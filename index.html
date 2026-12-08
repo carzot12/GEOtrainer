@@ -52,7 +52,6 @@
         <article class="question-card" id="question-card">
           <div class="question-meta">
             <span class="question-type" id="question-type">Freitext</span>
-            <span class="question-points" id="question-points">1 Punkt</span>
           </div>
           <p class="eyebrow is-hidden" id="question-eyebrow"></p>
           <h2 id="question-title"></h2>
@@ -68,6 +67,7 @@
       </section>
 
       <section class="screen result-screen is-hidden" id="result-screen" aria-labelledby="result-title">
+        <div class="confetti is-hidden" id="confetti" aria-hidden="true"></div>
         <p class="kicker">Test abgeschlossen</p>
         <h1 id="result-title">Deine Auswertung</h1>
         <div class="score-hero">
@@ -75,25 +75,28 @@
             <span id="score-percent">0 %</span>
           </div>
           <div class="score-copy">
-            <strong id="score-points">0 von 65 Punkten</strong>
-            <span id="score-message">Schau dir deine Antworten in Ruhe an.</span>
+            <strong id="score-message">Schau dir deine Antworten in Ruhe an.</strong>
           </div>
         </div>
 
         <div class="status-summary" aria-label="Antwortstatistik">
           <div class="status-card status-card--correct"><strong id="correct-count">0</strong><span>Richtig</span></div>
-          <div class="status-card status-card--partial"><strong id="partial-count">0</strong><span>Teilweise richtig</span></div>
           <div class="status-card status-card--wrong"><strong id="wrong-count">0</strong><span>Falsch</span></div>
         </div>
 
-        <div class="review-heading">
-          <h2>Alle Fragen im Überblick</h2>
-          <p>Vergleiche deine Antworten mit den richtigen Lösungen.</p>
+        <div class="review-heading" id="review-heading">
+          <h2>Fehlerkorrektur</h2>
+          <p>Hier kannst du deine falschen Antworten verbessern.</p>
         </div>
         <div class="review-list" id="review-list"></div>
-        <button class="button button--primary button--large restart-button" id="restart-button" type="button">Test erneut starten</button>
+        <div class="result-actions">
+          <button class="button button--secondary button--large" id="retry-errors-button" type="button">Fehler erneut üben</button>
+          <button class="button button--primary button--large" id="restart-button" type="button">Gesamten Test wiederholen</button>
+        </div>
       </section>
     </main>
+
+    <p class="sr-only" id="keyboard-status" role="status" aria-live="polite"></p>
 
     <noscript>Für diese Lernanwendung muss JavaScript aktiviert sein.</noscript>
     <script src="questions.js"></script>

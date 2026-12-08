@@ -4,12 +4,17 @@ Eine einfache, vollständig browserbasierte Lernanwendung zur Vorbereitung auf d
 
 ## Inhalt
 
-- 29 Fragen mit 65 erreichbaren Teilpunkten
+- 29 gleichwertige Fragen mit einfacher Richtig/Falsch-Bewertung
 - alle Fragen und Teilfragen aus dem Word-Dokument
 - Multiple Choice, Freitext, mehrere Freitextantworten, Lückentext, Richtig/Falsch, Zuordnungen und Kartenaufgabe
-- zufällige Reihenfolge der Fragen sowie der Multiple-Choice- und Zuordnungsoptionen
-- tolerante Freitextprüfung bei Groß-/Kleinschreibung und kleinen Tippfehlern
-- Teilpunkte und vollständige Auswertung
+- fester Einstiegsblock: zuerst die neun Bundesländer, danach ihre Landeshauptstädte
+- zufällige Reihenfolge der übrigen 27 Fragen sowie der Multiple-Choice- und Zuordnungsoptionen
+- tolerante Freitextprüfung für Stichwörter, Sätze, Synonyme, Singular/Plural und kleinere Tippfehler
+- Bedienung mit Enter sowie weiterhin mit den sichtbaren Navigationsbuttons
+- Ergebnis in Prozent auf Basis richtig beantworteter Fragen, ohne Punkte oder Teilpunkte
+- Fehlerkorrektur mit Einzelanzeige falscher bzw. unvollständiger Teilantworten
+- Wiederholung ausschließlich der Fehler oder des gesamten Tests
+- Konfetti bei 100 Prozent
 - responsive Darstellung für Smartphone, Tablet und Computer
 - keine Registrierung, Cookies, Datenbank oder personenbezogenen Daten
 
