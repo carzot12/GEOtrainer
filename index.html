@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Interaktive Vorbereitung auf den Geografie-Test über Österreich am 18.12.2026.">
+    <meta name="theme-color" content="#1769aa">
+    <title>GEO – Österreich</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="background-shape background-shape--one" aria-hidden="true"></div>
+    <div class="background-shape background-shape--two" aria-hidden="true"></div>
+
+    <main class="app-shell" id="app">
+      <section class="screen start-screen" id="start-screen" aria-labelledby="start-title">
+        <div class="hero-icon" aria-hidden="true">AT</div>
+        <p class="kicker">Dein Geografie-Training</p>
+        <h1 id="start-title">GEO – Österreich</h1>
+        <p class="subtitle">Vorbereitung auf den Geografie-Test am 18.12.2026</p>
+
+        <div class="start-facts" aria-label="Informationen zum Test">
+          <div class="fact">
+            <span class="fact__number" id="question-count">29</span>
+            <span class="fact__label">Fragen</span>
+          </div>
+          <div class="fact">
+            <span class="fact__number">Alle</span>
+            <span class="fact__label">Themen</span>
+          </div>
+          <div class="fact">
+            <span class="fact__number">Ohne</span>
+            <span class="fact__label">Zeitlimit</span>
+          </div>
+        </div>
+
+        <p class="start-note">Beantworte alle Fragen in deinem Tempo. Die Lösungen siehst du erst nach dem Abschluss.</p>
+        <button class="button button--primary button--large" id="start-button" type="button">Test starten</button>
+      </section>
+
+      <section class="screen exam-screen is-hidden" id="exam-screen" aria-labelledby="question-title">
+        <header class="exam-header">
+          <div class="exam-header__row">
+            <span class="brand">GEO – Österreich</span>
+            <span class="counter" id="question-counter">Frage 1 von 29</span>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Testfortschritt" aria-valuemin="1" aria-valuemax="29" aria-valuenow="1">
+            <div class="progress__bar" id="progress-bar"></div>
+          </div>
+        </header>
+
+        <article class="question-card" id="question-card">
+          <div class="question-meta">
+            <span class="question-type" id="question-type">Freitext</span>
+            <span class="question-points" id="question-points">1 Punkt</span>
+          </div>
+          <p class="eyebrow is-hidden" id="question-eyebrow"></p>
+          <h2 id="question-title"></h2>
+          <p class="question-hint is-hidden" id="question-hint"></p>
+          <div class="answer-area" id="answer-area"></div>
+        </article>
+
+        <nav class="exam-navigation" aria-label="Fragen-Navigation">
+          <button class="button button--secondary" id="back-button" type="button">Zurück</button>
+          <div class="question-dots" id="question-dots" aria-label="Fragenübersicht"></div>
+          <button class="button button--primary" id="next-button" type="button">Weiter</button>
+        </nav>
+      </section>
+
+      <section class="screen result-screen is-hidden" id="result-screen" aria-labelledby="result-title">
+        <p class="kicker">Test abgeschlossen</p>
+        <h1 id="result-title">Deine Auswertung</h1>
+        <div class="score-hero">
+          <div class="score-ring" id="score-ring" aria-label="Ergebnis in Prozent">
+            <span id="score-percent">0 %</span>
+          </div>
+          <div class="score-copy">
+            <strong id="score-points">0 von 65 Punkten</strong>
+            <span id="score-message">Schau dir deine Antworten in Ruhe an.</span>
+          </div>
+        </div>
+
+        <div class="status-summary" aria-label="Antwortstatistik">
+          <div class="status-card status-card--correct"><strong id="correct-count">0</strong><span>Richtig</span></div>
+          <div class="status-card status-card--partial"><strong id="partial-count">0</strong><span>Teilweise richtig</span></div>
+          <div class="status-card status-card--wrong"><strong id="wrong-count">0</strong><span>Falsch</span></div>
+        </div>
+
+        <div class="review-heading">
+          <h2>Alle Fragen im Überblick</h2>
+          <p>Vergleiche deine Antworten mit den richtigen Lösungen.</p>
+        </div>
+        <div class="review-list" id="review-list"></div>
+        <button class="button button--primary button--large restart-button" id="restart-button" type="button">Test erneut starten</button>
+      </section>
+    </main>
+
+    <noscript>Für diese Lernanwendung muss JavaScript aktiviert sein.</noscript>
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
